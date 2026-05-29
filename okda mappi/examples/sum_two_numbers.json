@@ -1,0 +1,14 @@
+{
+  "title": "Sum of Two Integers",
+  "statement": "Given two integers a and b, print their sum.",
+  "input_format": "Two integers a and b separated by whitespace.",
+  "output_format": "Print one integer: a + b.",
+  "constraints": "-10^12 <= a, b <= 10^12",
+  "samples": [
+    {
+      "name": "sample_1",
+      "stdin": "2 3\n",
+      "expected": "5\n"
+    }
+  ]
+}
